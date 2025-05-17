@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tokopedia Products</title>
+    <style>
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .product-name {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .product-price {
+            color: #e91e63;
+            font-size: 1.2em;
+            margin-bottom: 5px;
+        }
+        .product-rating {
+            color: #ffc107;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tokopedia Products</h1>
+    <div class="product-grid">
+        {% for item in items %}
+        <div class="product-card">
+            <div class="product-name">{{ item.name }}</div>
+            <div class="product-price">{{ item.price }}</div>
+            <div class="product-rating">Rating: {{ item.rating }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html> 

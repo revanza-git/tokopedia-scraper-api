@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tokopedia Product Scraper</title>
+</head>
+<body>
+    <h1>Tokopedia Product Scraper</h1>
+    <p><a href="{{ url_for('all_tokopedia_items') }}">All Tokopedia Items [{{ total_count }}]</a></p>
+    {% for search_phrase, count in search_phrases_and_counts %}
+    <p><a href="tokopedia_items_{{ search_phrase }}">Tokopedia Items - {{ search_phrase }} [{{ count }}]</a></p>
+    {% endfor %}
+</body>
+</html>

@@ -1,0 +1,7 @@
+gtx1070
+gtx1080
+gtx1080 Ti
+rtx2060
+rtx2070
+rtx2080
+rtx2080 Ti
