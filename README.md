@@ -4,12 +4,12 @@ A robust API service that scrapes product data from Tokopedia (Indonesian e-comm
 
 ## 🛠️ Technology Stack
 
-- **Python 3.8+**: Core programming language
+- **Python 3.10+**: Core programming language
 - **Selenium 3.141.0**: Web automation and scraping
   - Uses Chrome in headless mode for efficient scraping
   - Handles dynamic content loading and pagination
   - Extracts product name, price, and rating
-- **Flask 3.0.0**: Lightweight web framework for API endpoints
+- **Flask 3.1.3**: Lightweight web framework for API endpoints
 - **BeautifulSoup4 4.12.2**: HTML parsing and data extraction
 - **Pandas 2.1.3**: Data manipulation and CSV export
 - **PostgreSQL**: Database for storing scraped data
@@ -18,7 +18,7 @@ A robust API service that scrapes product data from Tokopedia (Indonesian e-comm
 
 ## 📋 Prerequisites
 
-1. **Python 3.8 or higher**
+1. **Python 3.10 or higher**
 
    ```bash
    python --version
